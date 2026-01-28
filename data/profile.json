@@ -1,0 +1,67 @@
+{
+  "name": "Pedro Leonel",
+  "photo": "https://avatars.githubusercontent.com/u/91296256?s=400&u=2428e3747a681cf95c521bf4cc70f1acb56313ce&v=4",
+  "job": "Desenvolvedor Júnior",
+  "location": "Caruaru - PE",
+  "phone": "(81) 99640-6838",
+  "email": "pedroleonelmaciel99@gmail.com",
+  "skills": {
+    "hardSkills": [
+      {
+        "name": "html",
+        "logo": "https://raw.githubusercontent.com/digitalinnovationone/js-portfolio/main/data/imgs/html.png"
+      },
+      {
+        "name": "css",
+        "logo": "https://raw.githubusercontent.com/digitalinnovationone/js-portfolio/main/data/imgs/css.png"
+      },
+      {
+        "name": "js",
+        "logo": "https://raw.githubusercontent.com/digitalinnovationone/js--portfolio/main/data/imgs/js.png"
+      },
+      {
+        "name": "mysql",
+        "logo": "https://raw.githubusercontent.com/digitalinnovationone/js-portfolio/main/data/imgs/mysql.png"
+      },
+      {
+        "name": "python",
+        "logo": "https://raw.githubusercontent.com/digitalinnovationone/js-portfolio/main/data/imgs/python.png"
+      },
+      {
+        "name": "vscode",
+        "logo": "https://raw.githubusercontent.com/digitalinnovationone/js-portfolio/main/data/imgs/vscode.png"
+      }
+    ],
+    "softSkills": [
+      "Empatia",
+      "Liderança",
+      "Trabalho em equipe",
+      "Flexibilidade",
+      "Organização"
+    ]
+  },
+  "languages": [
+    "Português BR",
+    "Inglês (Básico)",
+    "Espanhol (intermediário)"
+  ],
+  "portfolio": [
+    {
+      "name": "Curso Ministrado na DIO para a criação de uma Pokedex",
+      "url": "https://github.com/PedroLeonelMacielSilva/Dio-desfio-Pokedex",
+      "github": true
+    },
+    {
+      "name": "Curso Ministrado na DIO para a criação de um Jogo de Pedra, Papel e Tesoura",
+      "url": "https://github.com/PedroLeonelMacielSilva/Dio-desafio-jogo",
+      "github": true
+    }
+  ],
+  "professionalExperience": [
+    {
+      "name": "Estágiario no Hospital Santa Efigênia",
+      "period": "Ago 2023 - Set 2024",
+      "description": "Atuei com manutenção preventiva e melhorias em computadores, manutenção de impressoras e periféricos, suporte à infraestrutura de redes e resolução de chamados relacionados a atividades administrativas do setor de TI."
+    }
+  ]
+}
